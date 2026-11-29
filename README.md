@@ -5,3 +5,4 @@ Built web versions of the Runik prototypes (source lives in a private repo). Ope
 - Prototype A2, top-down with two thumbs and runes drawn on the field: the site root (replaced prototype A on 2026-11-28)
 - Prototype B, behind the caster: the `b/` folder
 - Prototype C, roguelike duels: the `c/` folder
+- Prototype D, cards in a horde (minions and spells, no drawing): the `d/` folder
