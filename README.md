@@ -6,3 +6,4 @@ Built web versions of the Runik prototypes (source lives in a private repo). Ope
 - Prototype B, behind the caster: the `b/` folder
 - Prototype C, roguelike duels: the `c/` folder
 - Prototype D, cards in a horde (minions and spells, no drawing): the `d/` folder
+- Version E, D rebuilt for feel and replay (combo, souls, sound, unlocks, duel showpiece): the `e/` folder
